@@ -13,7 +13,7 @@ export const DSH_BUNDLE: HarnessBundle = {
   id: 'dsh',
   name: 'DeepSeek Harness',
   brandIcon: '/whale-girl-icon.png',
-  repoUrl: 'https://github.com/shengzhaowei/dsh-visualizer',
+  repoUrl: 'https://github.com/shengzhaowei/learnagentai',
   repoLabel: '本站源码',
   storagePrefix: 'dsh-visualizer',
   deckTitle: 'DSH 插件全息卡册',
